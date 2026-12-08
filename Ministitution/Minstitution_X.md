@@ -1,15 +1,12 @@
-Minstitution X: What Makes an Institution Worth Trusting?
-Blaine Smith, #OPEN_TO_WORK
-Blaine Smith
-Independent Systems Researcher & AI Systems Developer | Governance, Diagnostics, Validation & Human-Centered AI
+# Minstitution X: What Makes an Institution Worth Trusting?
 
+**Blaine Smith** · `#OPEN_TO_WORK`
+*Independent Systems Researcher & AI Systems Developer | Governance, Diagnostics, Validation & Human-Centered AI*
+*Published: June 26, 2026*
 
-June 26, 2026
+*Is trust something institutions demand? Or, is it something people choose when an institution preserves their agency?*
 
-Is trust something institutions demand? Or, is it something people choose when an institution preserves their agency?
-
-
-A Simple Conversation
+## A Simple Conversation
 A young boy comes home from school.
 
 His head is down.
@@ -18,27 +15,27 @@ His parents know something happened.
 
 His mother kneels beside him.
 
-"What happened?"
+> "What happened?"
 
 He hesitates.
 
-"I... I don't know."
+> "I... I don't know."
 
-"Did someone hurt you?"
+> "Did someone hurt you?"
 
-"I don't know."
+> "I don't know."
 
-"Did you see something?"
+> "Did you see something?"
 
-"I think so."
+> "I think so."
 
 His mother gently replies,
 
-"That's okay. Just tell me what you remember."
+> "That's okay. Just tell me what you remember."
 
 His father takes a slow breath.
 
-"Son... if we're going to help you, I need you to be as accurate as you can."
+> "Son... if we're going to help you, I need you to be as accurate as you can."
 
 Neither parent is wrong.
 
@@ -114,7 +111,7 @@ It begins with the individual.
 
 Every person quietly asks the same question.
 
-"Can I participate honestly here?"
+> "Can I participate honestly here?"
 
 If the answer is no...
 
@@ -128,9 +125,9 @@ People may follow instructions.
 
 But compliance is not trust.
 
-Trust is the decision to continue participating because you believe your observations matter.
+**Trust is the decision to continue participating because you believe your observations matter.**
 
-Transparency, Honesty, and Agency
+## Transparency, Honesty, and Agency
 Agency doesn't exist on its own.
 
 It depends on two things.
@@ -227,9 +224,9 @@ If our intention drifts toward optimizing people out of the equation...
 
 AI can amplify that as well.
 
-The amplifier isn't making the decision.
+**The amplifier isn't making the decision.**
 
-We are.
+**We are.**
 
 The question has never been whether AI is good or bad.
 

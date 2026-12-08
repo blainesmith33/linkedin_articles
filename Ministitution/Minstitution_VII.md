@@ -1,13 +1,10 @@
-Minstitution VII: Which Observations Should Influence the System?
-Blaine Smith, #OPEN_TO_WORK
-Blaine Smith
-Independent Systems Researcher & AI Systems Developer | Governance, Diagnostics, Validation & Human-Centered AI
+# Minstitution VII: Which Observations Should Influence the System?
 
+**Blaine Smith** · `#OPEN_TO_WORK`
+*Independent Systems Researcher & AI Systems Developer | Governance, Diagnostics, Validation & Human-Centered AI*
+*Published: June 16, 2026*
 
-June 16, 2026
-
-The observer contributes reality. The system contributes evaluation.
-
+*The observer contributes reality. The system contributes evaluation.*
 
 Imagine a child notices something unusual.
 
@@ -19,13 +16,13 @@ She doesn't know whether it belongs in observations, concerns, questions, or sug
 
 She only knows one thing:
 
-"I noticed something."
+> "I noticed something."
 
 In the image accompanying this article, the child places her note in the wrong category.
 
 The note says:
 
-"I noticed something unusual."
+> "I noticed something unusual."
 
 Yet it appears beneath "Ideas & Suggestions" instead of "Observations."
 
@@ -49,9 +46,9 @@ The observer's responsibility is not necessarily classification.
 
 The observer's responsibility is observation.
 
-The observer contributes reality.
+**The observer contributes reality.**
 
-The system contributes evaluation.
+**The system contributes evaluation.**
 
 This idea connects directly to the previous article on observation.
 
@@ -103,9 +100,9 @@ That requires investigation.
 
 This changes how we think about governance.
 
-Governance is not deciding who is right.
+**Governance is not deciding who is right.**
 
-Governance is deciding how uncertainty is explored.
+**Governance is deciding how uncertainty is explored.**
 
 When an observation enters a system, governance helps determine:
 

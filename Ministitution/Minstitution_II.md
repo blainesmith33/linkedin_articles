@@ -1,13 +1,10 @@
-Minstitution II: Does AI Provide Intent, or Amplify It?
-Blaine Smith, #OPEN_TO_WORK
-Blaine Smith
-Independent Systems Researcher & AI Systems Developer | Governance, Diagnostics, Validation & Human-Centered AI
+# Minstitution II: Does AI Provide Intent, or Amplify It?
 
+**Blaine Smith** · `#OPEN_TO_WORK`
+*Independent Systems Researcher & AI Systems Developer | Governance, Diagnostics, Validation & Human-Centered AI*
+*Published: June 4, 2026*
 
-June 4, 2026
-
-Can Human Intent Be Amplified Without Being Replaced?
-
+*Can Human Intent Be Amplified Without Being Replaced?*
 
 In my previous article, I explored the idea of a Minstitution: an individual augmented by systems capable of performing functions that previously required organizational scale.
 
@@ -147,15 +144,15 @@ If AI were truly providing the direction, why was so much effort required to kee
 
 Why was I constantly saying:
 
-"That's not what I mean."
+> "That's not what I mean."
 
-"That's drifting."
+> "That's drifting."
 
-"Go back."
+> "Go back."
 
-"Refine that."
+> "Refine that."
 
-"That's not aligned with the objective."
+> "That's not aligned with the objective."
 
 The more I thought about it, the less convinced I became that AI was supplying the vision.
 
@@ -253,7 +250,7 @@ And I believe it should.
 
 Because understanding is not merely educational.
 
-Understanding is corrective.
+**Understanding is corrective.**
 
 The more people who can meaningfully understand a system, the more people become capable of identifying assumptions, limitations, failures, and misalignment.
 
@@ -267,11 +264,11 @@ The goal is to reduce the number of edge cases that survive simply because too f
 
 Whether AI provides intent or amplifies it, I kept arriving at the same conclusion.
 
-Transparency matters.
+**Transparency matters.**
 
-Honesty matters.
+**Honesty matters.**
 
-Agency matters.
+**Agency matters.**
 
 Not merely because they help build trust.
 

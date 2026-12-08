@@ -1,13 +1,10 @@
-Minstitution VI: Can Reality Be Understood From One Perspective?
-Blaine Smith, #OPEN_TO_WORK
-Blaine Smith
-Independent Systems Researcher & AI Systems Developer | Governance, Diagnostics, Validation & Human-Centered AI
+# Minstitution VI: Can Reality Be Understood From One Perspective?
 
+**Blaine Smith** · `#OPEN_TO_WORK`
+*Independent Systems Researcher & AI Systems Developer | Governance, Diagnostics, Validation & Human-Centered AI*
+*Published: June 15, 2026*
 
-June 15, 2026
-
-How Do Many Perspectives Become Shared Understanding?
-
+*How Do Many Perspectives Become Shared Understanding?*
 
 In the previous article, I explored a question that emerged from continuity:
 
@@ -37,7 +34,7 @@ Judgment matters.
 
 But the more I thought about it, the more I began to question a simple assumption:
 
-Can any single perspective ever be enough?
+**Can any single perspective ever be enough?**
 
 Because expertise and observation are not the same thing.
 
@@ -91,7 +88,7 @@ For a long time, I assumed the goal was to determine which observer possessed th
 
 Increasingly, I suspect that is the wrong question.
 
-The goal is not identifying the observer who sees reality.
+**The goal is not identifying the observer who sees reality.**
 
 The goal is constructing the most accurate representation of reality possible from the observations available.
 

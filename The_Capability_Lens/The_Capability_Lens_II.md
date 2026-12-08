@@ -1,13 +1,10 @@
-The Capability Lens II: How Much of Reality Can We Represent?
-Blaine Smith, #OPEN_TO_WORK
-Blaine Smith
-Independent Systems Researcher & AI Systems Developer | Governance, Diagnostics, Validation & Human-Centered AI
+# The Capability Lens II: How Much of Reality Can We Represent?
 
+**Blaine Smith** · `#OPEN_TO_WORK`
+*Independent Systems Researcher & AI Systems Developer | Governance, Diagnostics, Validation & Human-Centered AI*
+*Published: June 28, 2026*
 
-June 28, 2026
-
-Every representation reveals something. Every representation leaves something unseen.
-
+*Every representation reveals something. Every representation leaves something unseen.*
 
 Long before books...
 
@@ -71,7 +68,7 @@ Yet somehow...
 
 Those few lines allowed another person to begin understanding something they had never experienced for themselves.
 
-One of Humanity's Greatest Inventions
+## One of Humanity's Greatest Inventions
 
 Perhaps that was one of humanity's greatest inventions.
 
@@ -121,7 +118,7 @@ A resume leaves out much of a person's life.
 
 No representation has ever contained all of reality.
 
-The Other Half of the Equation
+## The Other Half of the Equation
 
 But creating a representation is only half the story.
 
@@ -155,9 +152,9 @@ Sometimes those assumptions are remarkably accurate.
 
 Sometimes they couldn't be farther from the truth.
 
-The creator decides what to include.
+**The creator decides what to include.**
 
-The observer decides what it means.
+**The observer decides what it means.**
 
 Both decisions shape understanding.
 
@@ -165,7 +162,7 @@ The creator has a responsibility to represent reality honestly.
 
 The observer has a responsibility to remember that every representation is incomplete.
 
-Looking Beyond the Representation
+## Looking Beyond the Representation
 
 If honest representations aren't enough...
 
@@ -187,7 +184,7 @@ No conversation has ever fit completely inside a summary.
 
 No drawing has ever fit completely inside the experience that inspired it.
 
-Reality is always larger than the lens we choose to view it through.
+**Reality is always larger than the lens we choose to view it through.**
 
 If every representation reveals something...
 

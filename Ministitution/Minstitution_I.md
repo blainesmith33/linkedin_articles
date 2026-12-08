@@ -1,13 +1,10 @@
-Minstitution I: What Happens When Individuals Gain Institutional Capability Through AI?
-Blaine Smith, #OPEN_TO_WORK
-Blaine Smith
-Independent Systems Researcher & AI Systems Developer | Governance, Diagnostics, Validation & Human-Centered AI
+# Minstitution I: What Happens When Individuals Gain Institutional Capability Through AI?
 
+**Blaine Smith** · `#OPEN_TO_WORK`
+*Independent Systems Researcher & AI Systems Developer | Governance, Diagnostics, Validation & Human-Centered AI*
+*Published: June 1, 2026*
 
-June 1, 2026
-
-When Capability, Continuity, and Governance Become Accessible to Individuals
-
+*When Capability, Continuity, and Governance Become Accessible to Individuals*
 
 Over the past six months, I have found myself asking a question I never expected to ask:
 
@@ -115,7 +112,7 @@ When most people think about institutions, they imagine buildings, budgets, depa
 
 I increasingly believe those things are manifestations of institutions rather than the institutions themselves.
 
-The institution is the function.
+**The institution is the function.**
 
 The building stores the function.
 
@@ -223,7 +220,7 @@ It did not determine what success looked like.
 
 And it did not provide the intent.
 
-The intent always came from me.
+**The intent always came from me.**
 
 The funny thing is that I did not set out to create the concept of a Minstitution.
 
@@ -243,7 +240,7 @@ What had emerged felt much closer to institutional capability operating with min
 
 At some point I laughed and thought:
 
-"Minstitution."
+> "Minstitution."
 
 A minimum institution.
 

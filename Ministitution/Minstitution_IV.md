@@ -1,13 +1,10 @@
-Minstitution IV: What Happens When Specialized Systems Begin to Cooperate?
-Blaine Smith, #OPEN_TO_WORK
-Blaine Smith
-Independent Systems Researcher & AI Systems Developer | Governance, Diagnostics, Validation & Human-Centered AI
+# Minstitution IV: What Happens When Specialized Systems Begin to Cooperate?
 
+**Blaine Smith** · `#OPEN_TO_WORK`
+*Independent Systems Researcher & AI Systems Developer | Governance, Diagnostics, Validation & Human-Centered AI*
+*Published: June 14, 2026*
 
-June 14, 2026
-
-How Does Information Become Understanding?
-
+*How Does Information Become Understanding?*
 
 In the previous article, I explored a simple question:
 
@@ -65,7 +62,7 @@ Gradually, uncertainty begins to shrink.
 
 The hospital is not simply applying expertise.
 
-The hospital is reducing ambiguity.
+**The hospital is reducing ambiguity.**
 
 That realization changed how I viewed the institution.
 
@@ -99,9 +96,9 @@ To integrate it.
 
 That distinction felt important.
 
-Expertise determines how information is evaluated.
+**Expertise determines how information is evaluated.**
 
-It does not determine where information originates.
+**It does not determine where information originates.**
 
 Not every observation will matter, but the observations that matter cannot be evaluated if they never reach the system.
 

@@ -1,13 +1,10 @@
-Minstitution IX: Where Does Legitimate Authority Come From?
-Blaine Smith, #OPEN_TO_WORK
-Blaine Smith
-Independent Systems Researcher & AI Systems Developer | Governance, Diagnostics, Validation & Human-Centered AI
+# Minstitution IX: Where Does Legitimate Authority Come From?
 
+**Blaine Smith** · `#OPEN_TO_WORK`
+*Independent Systems Researcher & AI Systems Developer | Governance, Diagnostics, Validation & Human-Centered AI*
+*Published: June 24, 2026*
 
-June 24, 2026
-
-When should someone feel safe enough to speak?
-
+*When should someone feel safe enough to speak?*
 
 Imagine you're fourteen years old.
 
@@ -41,7 +38,7 @@ You sit down at your computer.
 
 You type only one sentence.
 
-"I noticed something unusual."
+> "I noticed something unusual."
 
 You hesitate for a moment.
 
@@ -173,9 +170,9 @@ They must believe the system deserves to hear it.
 
 That relationship changes everything.
 
-People do not become participants simply because a system possesses authority.
+**People do not become participants simply because a system possesses authority.**
 
-They become participants because they believe someone is willing to listen.
+**They become participants because they believe someone is willing to listen.**
 
 Seen this way, legitimate authority is not merely the ability to make decisions.
 

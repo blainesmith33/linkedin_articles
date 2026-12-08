@@ -1,13 +1,10 @@
-Minstitution III: Why Complex Problems Eventually Require Specialized Systems.
-Blaine Smith, #OPEN_TO_WORK
-Blaine Smith
-Independent Systems Researcher & AI Systems Developer | Governance, Diagnostics, Validation & Human-Centered AI
+# Minstitution III: Why Complex Problems Eventually Require Specialized Systems.
 
+**Blaine Smith** · `#OPEN_TO_WORK`
+*Independent Systems Researcher & AI Systems Developer | Governance, Diagnostics, Validation & Human-Centered AI*
+*Published: June 5, 2026*
 
-June 5, 2026
-
-When Capability Grows, Specialization Emerges
-
+*When Capability Grows, Specialization Emerges*
 
 One of the questions I keep getting is surprisingly practical:
 
@@ -79,11 +76,11 @@ As expertise becomes possible, reliability improves.
 
 As reliability improves, more complex objectives become achievable.
 
-Specialization is not merely an efficiency mechanism.
+**Specialization is not merely an efficiency mechanism.**
 
-It is a clarity mechanism.
+**It is a clarity mechanism.**
 
-Ultimately, it is an ambiguity-reduction mechanism.
+**Ultimately, it is an ambiguity-reduction mechanism.**
 
 When everything is responsible for everything, it becomes difficult to determine:
 
@@ -223,7 +220,7 @@ When specialization becomes possible, expertise becomes possible.
 
 And when specialized participants cooperate effectively, ecosystems emerge.
 
-The ecosystem was never the objective.
+**The ecosystem was never the objective.**
 
 The objective was creating the conditions under which capability could reliably emerge.
 

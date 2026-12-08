@@ -1,19 +1,16 @@
-Minstitution VIII: What Happens When Observations Stop Reaching Governance?
-Blaine Smith, #OPEN_TO_WORK
-Blaine Smith
-Independent Systems Researcher & AI Systems Developer | Governance, Diagnostics, Validation & Human-Centered AI
+# Minstitution VIII: What Happens When Observations Stop Reaching Governance?
 
+**Blaine Smith** · `#OPEN_TO_WORK`
+*Independent Systems Researcher & AI Systems Developer | Governance, Diagnostics, Validation & Human-Centered AI*
+*Published: June 19, 2026*
 
-June 19, 2026
-
-Transparency, Honesty, Agency, and the Future of Participatory Governance
-
+*Transparency, Honesty, Agency, and the Future of Participatory Governance*
 
 Imagine a teenage girl sitting in her bedroom in front of a computer.
 
 On the screen she has already typed a message:
 
-"I noticed something unusual."
+> "I noticed something unusual."
 
 Nothing more.
 
@@ -33,7 +30,11 @@ Thank you for contributing your observation.
 
 To help us understand what you observed:
 
-• What specifically did you notice? • When did it occur? • Where did it occur? • Why did it stand out to you? • Has this happened before?
+- What specifically did you notice?
+- When did it occur?
+- Where did it occur?
+- Why did it stand out to you?
+- Has this happened before?
 
 On the side of the screen she can see the process that will follow.
 
@@ -109,11 +110,11 @@ The observer may not know whether it is important.
 
 The observer only knows one thing:
 
-"I noticed something."
+> "I noticed something."
 
-The responsibility of the observer is observation.
+**The responsibility of the observer is observation.**
 
-The responsibility of governance is understanding.
+**The responsibility of governance is understanding.**
 
 Recently I read a speech delivered by President John F. Kennedy to the American Newspaper Publishers Association in 1961.
 
@@ -131,7 +132,7 @@ How do institutions maintain legitimacy when participants cannot understand how 
 
 One line from the speech stands out:
 
-"Even today, there is little value in insuring the survival of our nation if our traditions do not survive with it."
+> "Even today, there is little value in insuring the survival of our nation if our traditions do not survive with it."
 
 That idea struck me because the challenge facing any governance system is not simply survival.
 
@@ -259,9 +260,9 @@ Such a system does not eliminate the need for security.
 
 But when processes can be examined, when decisions can be understood, and when participants can meaningfully engage with the systems that affect them, the rewards for unnecessary secrecy begin to diminish.
 
-Transparency becomes the default.
+**Transparency becomes the default.**
 
-Concealment becomes the exception.
+**Concealment becomes the exception.**
 
 Trust becomes earned rather than demanded.
 

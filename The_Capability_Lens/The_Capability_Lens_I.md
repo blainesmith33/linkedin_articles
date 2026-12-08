@@ -1,13 +1,10 @@
-The Capability Lens I: How Much of Your Life Disappears When You Try to Summarize It?
-Blaine Smith, #OPEN_TO_WORK
-Blaine Smith
-Independent Systems Researcher & AI Systems Developer | Governance, Diagnostics, Validation & Human-Centered AI
+# The Capability Lens I: How Much of Your Life Disappears When You Try to Summarize It?
 
+**Blaine Smith** · `#OPEN_TO_WORK`
+*Independent Systems Researcher & AI Systems Developer | Governance, Diagnostics, Validation & Human-Centered AI*
+*Published: June 24, 2026*
 
-June 24, 2026
-
-And how much of what remains is simply assumed?
-
+*And how much of what remains is simply assumed?*
 
 Take a moment and think about those questions.
 
@@ -37,9 +34,9 @@ We compress a lifetime of experiences into a page or two and hope it accurately 
 
 Traditional resumes serve an important purpose. They provide a concise way to communicate employment history, education, and accomplishments. They help organizations compare candidates and make decisions efficiently.
 
-The problem is not that resumes are wrong.
+**The problem is not that resumes are wrong.**
 
-The problem is that they were designed to answer a specific question.
+**The problem is that they were designed to answer a specific question.**
 
 Where have you been?
 
@@ -119,7 +116,7 @@ Community contributions.
 
 Demonstrated outcomes.
 
-The goal is not to tell people who they are.
+**The goal is not to tell people who they are.**
 
 The goal is not to score people.
 
@@ -197,16 +194,16 @@ What evidence exists that I am capable of more than the labels I use to describe
 
 You may discover what I recently discovered myself.
 
-The story is larger than the summary.
+**The story is larger than the summary.**
 
 If these questions interest you, I invite you to follow along, challenge the ideas, share your perspectives, and help shape the future of The Human Capability Project.
 
 Because I suspect we are only beginning to understand how much human capability remains hidden in plain sight.
 
-Follow the Project
+## Follow the Project
 GitHub Repository:
 
-https://github.com/blainesmith33/human-capability-project
+[https://github.com/blainesmith33/human-capability-project](https://github.com/blainesmith33/human-capability-project)
 
 The Human Capability Project is being developed openly. Feedback, discussion, criticism, collaboration, and contributions are welcome.
 
@@ -217,6 +214,6 @@ Research, writing, open-source development, experimentation, and public resource
 
 If you find value in this work and would like to support its continued development, you can do so here:
 
-https://buymeacoffee.com/thehumancapabilityproject
+[https://buymeacoffee.com/thehumancapabilityproject](https://buymeacoffee.com/thehumancapabilityproject)
 
 Support is never expected, but it helps make continued research, development, writing, and public access possible.

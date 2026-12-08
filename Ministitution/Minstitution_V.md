@@ -1,13 +1,10 @@
-Minstitution V: What do you do when the Map Is Right, but the Road Is Gone?
-Blaine Smith, #OPEN_TO_WORK
-Blaine Smith
-Independent Systems Researcher & AI Systems Developer | Governance, Diagnostics, Validation & Human-Centered AI
+# Minstitution V: What do you do when the Map Is Right, but the Road Is Gone?
 
+**Blaine Smith** · `#OPEN_TO_WORK`
+*Independent Systems Researcher & AI Systems Developer | Governance, Diagnostics, Validation & Human-Centered AI*
+*Published: June 17, 2026*
 
-June 17, 2026
-
-Can Continuity Fail, Even When Alignment Succeeds?
-
+*Can Continuity Fail, Even When Alignment Succeeds?*
 
 Imagine following directions that were completely correct at the time.
 
@@ -67,9 +64,9 @@ What if the directions genuinely worked?
 
 What if the problem is not that the information was wrong, but that something changed after the information was created?
 
-A map is not reality.
+**A map is not reality.**
 
-A map is a representation of reality at a particular moment in time.
+**A map is a representation of reality at a particular moment in time.**
 
 It captures roads, landmarks, routes, and assumptions as they were understood when the map was made.
 
